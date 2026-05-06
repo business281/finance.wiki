@@ -1,6 +1,11 @@
+
+<img width="700" height="400" alt="je9vpJo9WikdEeZzuA1yB1aFtbE8J5xJ09p6Ecxs-Picsart-AiImageEnhancer" src="https://github.com/user-attachments/assets/1b52b237-d603-400f-ba6b-5423357bad4e" />
+
+--------
+
 Gold loans are often used because they allow borrowers to access funds against jewellery without selling it. While most people focus on the loan amount, repayment is shaped by multiple factors such as loan-to-value (LTV), interest rate, and tenure. The LTV ratio is especially important because it directly affects how much principal is borrowed, which in turn influences EMI calculations.
 
-### What LTV Means in a Gold Loan
+## What LTV Means in a Gold Loan
 
 The loan-to-value ratio is a key rule used by lenders to determine how much money can be given against pledged gold.
 
@@ -9,7 +14,7 @@ Value-based limit: If gold is valued at ₹1,00,000 and the LTV ratio is 75%, th
 Risk control factor: It helps manage lending risk by ensuring a margin is maintained, so fluctuations in gold prices do not fully impact the lender’s security.
 This structure ensures that loan amounts remain linked to underlying asset value.
 
-### How LTV Affects EMI Calculation
+## How LTV Affects EMI Calculation
 
 Since EMI is based on the principal amount, LTV indirectly determines repayment size.
 
@@ -18,7 +23,7 @@ Lower loan amount impact: A lower LTV results in smaller borrowing, which genera
 Direct relationship: EMI is closely linked to the sanctioned loan amount under LTV limits, so changes in LTV directly affect repayment size.
 This makes LTV one of the starting points for repayment estimation.
 
-### Interaction between Gold Value and Repayment
+## Interaction between Gold Value and Repayment
 
 Gold valuation plays an indirect but important role in EMI outcomes.
 
@@ -29,7 +34,7 @@ This connection makes gold price movements relevant to repayment planning.
 
 Before proceeding with a loan, some borrowers may also refer to a [Gold Loan Eligibility Calculator](https://www.google.com/url?q=https://www.bajajfinservmarkets.in/calculators/gold-loan-eligibility-calculator&sa=D&source=editors&ust=1777457849030570&usg=AOvVaw1wsMI_ARrAhiqWbhCdiOdB) to understand how their gold value may translate into an eligible loan amount.
 
-### Role of Gold Loan EMI Calculators in Planning
+## Role of Gold Loan EMI Calculators in Planning
 
 Digital tools help simplify repayment estimation by combining multiple variables.
 
@@ -38,7 +43,7 @@ Budget alignment: A [Gold Loan EMI Calculator](https://www.google.com/url?q=http
 Comparison view: Different loan amounts based on LTV can be compared to understand how borrowing choices affect repayment before finalising the loan.
 Such tools provide a structured view of repayment outcomes.
 
-### Tenure and Interest Influence on EMI
+## Tenure and Interest Influence on EMI
 
 While LTV defines borrowing capacity, tenure and interest determine repayment structure.
 
@@ -47,7 +52,7 @@ Interest rate effect: Even small changes in interest rates can noticeably affect
 Combined effect: LTV determines the starting loan amount, while tenure and interest rate together decide how heavy or light the repayment structure becomes.
 These elements together determine overall repayment comfort.
 
-### Managing Repayment within LTV Limits
+## Managing Repayment within LTV Limits
 
 Borrowers often consider ways to balance loan size and repayment load.
 
@@ -56,6 +61,6 @@ Timing considerations: The value of gold can vary at different times, which may 
 Partial repayment behaviour: Making partial repayments reduces the outstanding principal, which can gradually lower the total repayment burden over time.
 These factors help explain how borrowing decisions interact with repayment structure.
 
-### Conclusion
+## Conclusion
 
 LTV rules are a core factor in determining gold loan eligibility, and they directly influence the loan amount that forms the basis of EMI calculation. When combined with interest rates and repayment tenure, they shape the overall repayment structure. Understanding how these elements interact helps explain why two loans against similar gold can result in different EMIs depending on valuation and lending conditions at the time of borrowing.
